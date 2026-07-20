@@ -231,7 +231,7 @@ Open the notebook using:
 **Khushal Mishra**
 
 - GitHub: https://github.com/Khushal-mishra
-- LinkedIn: *Add your LinkedIn profile here*
+- LinkedIn: https://www.linkedin.com/in/khushal-mishra-267996206/
 
 ---
 
